@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aspire | Decants de Perfumes Exclusivos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/static/styles/style.css">
+</head>
+<body>
+
+<header class="logo-header">
+    <img src="/static/img/logo/aspire.png" alt="Aspire Logo" class="logo-main">
+</header>
+
+<section class="hero" id="inicio">
+    <div id="hero-bgs"></div>
+    <div class="hero-content">
+        <h1 class="hero-title">COLECCION ARABE EXCLUSIVA</h1>
+        <p class="hero-subtitle">EL ARTE DE LA PERFUMERIA EN DECANTS</p>
+    </div>
+    <a href="#productos" class="hero-scroll"><span></span></a>
+</section>
+
+<nav class="nav-bar">
+    <a href="#inicio">Inicio</a>
+    <a href="#productos">Productos</a>
+    <a href="#quienes-somos">Quienes Somos</a>
+    <a href="#decants">Decants</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<div class="promo-banner">
+    <p>Compra 15ml o mas en perfumes y llevate GRATIS un decant sorpresa de 5ml</p>
+</div>
+
+<section class="section section-lg" id="productos">
+    <h2>Nuestras Fragancias</h2>
+    <div class="sep-gold">
+        <span class="line"></span>
+        <span class="diamond">&#9670;</span>
+        <span class="line"></span>
+    </div>
+    <div class="perfume-grid" id="perfumeGrid"></div>
+</section>
+
+<section class="section section-sm" id="quienes-somos">
+    <h2>Quienes Somos</h2>
+    <div class="sep-gold">
+        <span class="line"></span>
+        <span class="diamond">&#9670;</span>
+        <span class="line"></span>
+    </div>
+    <div class="info-section">
+        <p>Somos una tienda apasionada por el mundo de la perfumeria, especializada en decants. Nuestro objetivo es acercarte a perfumes exclusivos de manera accesible, para que encuentres tu aroma ideal sin gastar de mas.</p>
+        <p style="margin-top:18px;">Cada decant que ofrecemos es cuidadosamente preparado, garantizando autenticidad, higiene y una experiencia fiel al perfume original.</p>
+        <p style="margin-top:18px;">Creemos que un buen perfume no es un lujo inalcanzable, sino una forma de expresion personal. Por eso, te damos la oportunidad de explorar diferentes estilos, ocasiones y sensaciones en cada fragancia. Mas que vender, buscamos que vivas la experiencia de encontrar tu esencia.</p>
+    </div>
+</section>
+
+<section class="section section-sm" id="decants">
+    <h2>Que Son Los Decants</h2>
+    <div class="sep-gold">
+        <span class="line"></span>
+        <span class="diamond">&#9670;</span>
+        <span class="line"></span>
+    </div>
+    <div class="info-section">
+        <p>Los decants son pequenas porciones de perfumes originales, cuidadosamente extraidas de sus frascos principales y trasladadas a envases mas practicos.</p>
+        <p style="margin-top:18px;">Esto te permite probar diferentes fragancias sin necesidad de invertir en un frasco completo, ideal si estas buscando tu aroma ideal o quieres variar segun la ocasion.</p>
+        <p style="margin-top:18px;">Cada decant conserva la misma esencia, calidad y aroma del perfume original, solo cambia la presentacion y el tamano. Son perfectos para llevar contigo, viajar o experimentar nuevos estilos sin compromiso.</p>
+        <img src="/static/img/fondos/DECANTS.jpeg" alt="Decants">
+    </div>
+</section>
+
+<section class="section section-sm" id="contacto">
+    <h2>Contactanos</h2>
+    <div class="sep-gold">
+        <span class="line"></span>
+        <span class="diamond">&#9670;</span>
+        <span class="line"></span>
+    </div>
+    <div class="contact-grid">
+        <div class="contact-card">
+            <h3>Instagram</h3>
+            <p>@aspire.pe</p>
+        </div>
+        <div class="contact-card">
+            <h3>Escribenos</h3>
+            <p>914 805 866<br>991 855 773<br>969 171 397</p>
+        </div>
+    </div>
+</section>
+
+<div class="logo-footer">
+    <img src="/static/img/logo/aspire.png" alt="Aspire">
+    <p>Aspire &mdash; Decants de Perfumes Exclusivos</p>
+</div>
+
+<div class="modal-overlay" id="modalOverlay" onclick="cerrarModal(event)">
+    <div class="modal" id="modal" onclick="event.stopPropagation()">
+        <button class="modal-close" onclick="cerrarModal()">&times;</button>
+        <div class="modal-img-wrap">
+            <img id="modalImg" src="" alt="">
+        </div>
+        <h3 id="modalTitle"></h3>
+        <div class="info-block">
+            <label>Caracteristicas</label>
+            <p id="modalChar"></p>
+        </div>
+        <div class="info-block">
+            <label>Uso Recomendado</label>
+            <p id="modalUso"></p>
+        </div>
+        <div class="prices">
+            <div class="price-tag">
+                <div class="ml">Decant 5ml</div>
+                <div class="val" id="modalP5"></div>
+            </div>
+            <div class="price-tag">
+                <div class="ml">Decant 10ml</div>
+                <div class="val" id="modalP10"></div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+var perfumesData = [];
+
+// --- CARGAR FONDOS ---
+fetch('/api/fondos')
+    .then(function(r) { return r.json(); })
+    .then(function(fondos) {
+        var container = document.getElementById('hero-bgs');
+        fondos.forEach(function(f, i) {
+            var div = document.createElement('div');
+            div.className = 'hero-bg' + (i === 0 ? ' active' : '');
+            div.style.backgroundImage = "url('/static/" + f + "')";
+            container.appendChild(div);
+        });
+        iniciarRotacion();
+    });
+
+function iniciarRotacion() {
+    var fondos = document.querySelectorAll('.hero-bg');
+    if (fondos.length === 0) return;
+    var idx = 0;
+    setInterval(function() {
+        fondos[idx].classList.remove('active');
+        idx = (idx + 1) % fondos.length;
+        fondos[idx].classList.add('active');
+    }, 5000);
+}
+
+// --- CARGAR PERFUMES ---
+fetch('/api/perfumes')
+    .then(function(r) { return r.json(); })
+    .then(function(data) {
+        perfumesData = data;
+        var grid = document.getElementById('perfumeGrid');
+        data.forEach(function(p, i) {
+            var card = document.createElement('div');
+            card.className = 'perfume-card';
+            card.onclick = (function(index) {
+                return function() { abrirModal(index); };
+            })(i);
+            card.innerHTML =
+                '<div class="perfume-card-img-wrap">' +
+                '<img src="/static/' + p.img_url + '" alt="' + p.nombre + '" loading="lazy">' +
+                '</div>' +
+                '<div class="name">' + p.nombre + '</div>';
+            grid.appendChild(card);
+        });
+    });
+
+// --- MODAL ---
+var overlay = document.getElementById('modalOverlay');
+var modalImg = document.getElementById('modalImg');
+var modalTitle = document.getElementById('modalTitle');
+var modalChar = document.getElementById('modalChar');
+var modalUso = document.getElementById('modalUso');
+var modalP5 = document.getElementById('modalP5');
+var modalP10 = document.getElementById('modalP10');
+
+function abrirModal(i) {
+    var p = perfumesData[i];
+    modalImg.src = '/static/' + p.img_url;
+    modalTitle.textContent = p.nombre;
+    modalChar.textContent = p.caracteristicas;
+    modalUso.textContent = p.uso;
+    modalP5.textContent = 'S/' + p.precio_5ml.toFixed(2);
+    modalP10.textContent = 'S/' + p.precio_10ml.toFixed(2);
+    overlay.classList.add('show');
+    document.body.style.overflow = 'hidden';
+}
+
+function cerrarModal(e) {
+    if (e && e.target !== overlay) return;
+    overlay.classList.remove('show');
+    document.body.style.overflow = '';
+}
+
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        overlay.classList.remove('show');
+        document.body.style.overflow = '';
+    }
+});
+</script>
+
+</body>
+</html>
