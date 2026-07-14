@@ -131,7 +131,7 @@
 var perfumesData = [];
 
 // --- CARGAR FONDOS ---
-fetch('/api/fondos')
+fetch('/static/api/fondos.json')
     .then(function(r) { return r.json(); })
     .then(function(fondos) {
         var container = document.getElementById('hero-bgs');
@@ -156,7 +156,7 @@ function iniciarRotacion() {
 }
 
 // --- CARGAR PERFUMES ---
-fetch('/api/perfumes')
+fetch('/static/api/perfumes.json')
     .then(function(r) { return r.json(); })
     .then(function(data) {
         perfumesData = data;

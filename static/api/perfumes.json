@@ -1,0 +1,290 @@
+[
+  {
+    "nombre": "Lattafa Khamrah",
+    "imagen": "Lattafa Khamrah.png",
+    "img_url": "img/perfumes/Lattafa Khamrah.png",
+    "caracteristicas": "Salida: canela, nuez moscada, toque licor.\nCorazon: praline, vainilla, haba tonka.\nFondo: ambar, benjui, madera dulce.",
+    "uso": "noche o clima fresco (Unisex)",
+    "precio_5ml": 19.0,
+    "precio_10ml": 35.0
+  },
+  {
+    "nombre": "Lattafa Bade'e Al Oud Sublime",
+    "imagen": "Lattafa Bade'e Al Oud Sublime.png",
+    "img_url": "img/perfumes/Lattafa Bade'e Al Oud Sublime.png",
+    "caracteristicas": "Salida: manzana, lichi, rosa.\nCorazon: ciruela, jazmin.\nFondo: vainilla, musgo, pachuli.",
+    "uso": "diario o casual (Unisex)",
+    "precio_5ml": 17.0,
+    "precio_10ml": 30.0
+  },
+  {
+    "nombre": "Lattafa Khamrah Qahwa",
+    "imagen": "Lattafa Khamrah Qahwa.png",
+    "img_url": "img/perfumes/Lattafa Khamrah Qahwa.png",
+    "caracteristicas": "Salida: cafe tostado, cardamomo, canela.\nCorazon: vainilla, caramelo oscuro.\nFondo: cafe cremoso, ambar, madera.",
+    "uso": "noche o casual (Masculino)",
+    "precio_5ml": 18.0,
+    "precio_10ml": 34.0
+  },
+  {
+    "nombre": "Lattafa Khamrah Dukhan",
+    "imagen": "Lattafa Khamrah Dukhan.png",
+    "img_url": "img/perfumes/Lattafa Khamrah Dukhan.png",
+    "caracteristicas": "Salida: pimienta, especies secas, humo.\nCorazon: incienso, resinas.\nFondo: ambar oscuro, cuero, oud ligero.",
+    "uso": "eventos nocturnos o frio (Masculino)",
+    "precio_5ml": 22.0,
+    "precio_10ml": 40.0
+  },
+  {
+    "nombre": "Armaf Tag Him Uomo Rosso",
+    "imagen": "Armaf Tag Him Uomo Rosso.png",
+    "img_url": "img/perfumes/Armaf Tag Him Uomo Rosso.png",
+    "caracteristicas": "Salida: lavanda, cardamomo, notas aromaticas.\nCorazon: especias calidas, pimienta negra.\nFondo: vainilla, haba tonka, incienso, pachuli.",
+    "uso": "ideal para noches, fiestas, clima fresco, citas (Masculino)",
+    "precio_5ml": 18.0,
+    "precio_10ml": 33.0
+  },
+  {
+    "nombre": "Armaf Odyssey Mandarin Sky",
+    "imagen": "Armaf Odyssey Mandarin Sky.png",
+    "img_url": "img/perfumes/Armaf Odyssey Mandarin Sky.png",
+    "caracteristicas": "Salida: mandarina, naranja roja.\nCorazon: caramelo, haba tonka.\nFondo: vainilla, ambar.",
+    "uso": "dia, tarde, climas calidos (Masculino)",
+    "precio_5ml": 17.0,
+    "precio_10ml": 30.0
+  },
+  {
+    "nombre": "Afnan 9 AM Dive",
+    "imagen": "Afnan 9 AM Dive.png",
+    "img_url": "img/perfumes/Afnan 9 AM Dive.png",
+    "caracteristicas": "Salida: limon, mandarina.\nCorazon: lavanda, te, oceano.\nFondo: almizcle, madera.",
+    "uso": "diario, verano, oficina (Masculino)",
+    "precio_5ml": 18.0,
+    "precio_10ml": 32.0
+  },
+  {
+    "nombre": "Afnan 9 PM",
+    "imagen": "Afnan 9 PM.png",
+    "img_url": "img/perfumes/Afnan 9 PM.png",
+    "caracteristicas": "Salida: manzana, canela.\nCorazon: lavanda, vainilla.\nFondo: haba tonka, ambar.",
+    "uso": "noche, fiestas, citas (Masculino)",
+    "precio_5ml": 17.0,
+    "precio_10ml": 32.0
+  },
+  {
+    "nombre": "Rasasi Hawas For Him",
+    "imagen": "Rasasi Hawas For Him.png",
+    "img_url": "img/perfumes/Rasasi Hawas For Him.png",
+    "caracteristicas": "Salida: bergamota, limon.\nCorazon: lavanda, especias suaves.\nFondo: madera, almizcle.",
+    "uso": "diario u oficina (Masculino)",
+    "precio_5ml": 21.0,
+    "precio_10ml": 40.0
+  },
+  {
+    "nombre": "Rasasi Hawas Tropical",
+    "imagen": "Rasasi Hawas Tropical.png",
+    "img_url": "img/perfumes/Rasasi Hawas Tropical.png",
+    "caracteristicas": "Salida: mango, pina, citricos.\nCorazon: coco, frutas dulces.\nFondo: almizcle, dulzor cremoso.",
+    "uso": "dia o calor (Masculino)",
+    "precio_5ml": 21.0,
+    "precio_10ml": 39.0
+  },
+  {
+    "nombre": "Maison A. Jean Lowe Inmortel",
+    "imagen": "Maison A. Jean Lowe Inmortel.png",
+    "img_url": "img/perfumes/Maison A. Jean Lowe Inmortel.png",
+    "caracteristicas": "Salida: bergamota, jengibre y toronja.\nCorazon: romero, geranio, salvia y notas acuaticas.\nFondo: ambroxan, ambar y almizcle.",
+    "uso": "diario, oficina, calor, salidas casuales y verano (Masculino)",
+    "precio_5ml": 18.0,
+    "precio_10ml": 33.0
+  },
+  {
+    "nombre": "Armaf Club de Nuit Maleka",
+    "imagen": "Armaf Club de Nuit Maleka.png",
+    "img_url": "img/perfumes/Armaf Club de Nuit Maleka.png",
+    "caracteristicas": "Salida: durazno, citricos.\nCorazon: rosa, jazmin.\nFondo: vainilla, almizcle.",
+    "uso": "diario o noche (Femenino)",
+    "precio_5ml": 20.0,
+    "precio_10ml": 35.0
+  },
+  {
+    "nombre": "Black XS L'Exces",
+    "imagen": "Black XS L'Exces.png",
+    "img_url": "img/perfumes/Black XS L'Exces.png",
+    "caracteristicas": "Salida: limon de amalfi, lavanda.\nCorazon: notas marinas, nargamota.\nFondo: ambar, pachuli.",
+    "uso": "noche, eventos, fiestas (Masculino)",
+    "precio_5ml": 40.0,
+    "precio_10ml": 69.0
+  },
+  {
+    "nombre": "Versace Eros Flame",
+    "imagen": "Versace Eros Flame.png",
+    "img_url": "img/perfumes/Versace Eros Flame.png",
+    "caracteristicas": "Salida: naranja, limon, pimienta negra.\nCorazon: geranio, rosa, pepperwood.\nFondo: vainilla, haba tonka, sandalo.",
+    "uso": "dia, clima fresco, noche, reuniones y fiestas (Masculino)",
+    "precio_5ml": 30.0,
+    "precio_10ml": 56.0
+  },
+  {
+    "nombre": "Armaf Club de Nuit Intense",
+    "imagen": "Armaf Club de Nuit Intense.png",
+    "img_url": "img/perfumes/Armaf Club de Nuit Intense.png",
+    "caracteristicas": "Salida: limon, pina y bergamota.\nCorazon: jazmin, abedul y rosa ahumada.\nFondo: almizcle, vainilla, ambar y pachuli.",
+    "uso": "salidas, citas nocturnas, clima fresco (Masculino)",
+    "precio_5ml": 21.0,
+    "precio_10ml": 40.0
+  },
+  {
+    "nombre": "Lattafa Art of Universe",
+    "imagen": "Lattafa Art of Universe.png",
+    "img_url": "img/perfumes/Lattafa Art of Universe.png",
+    "caracteristicas": "Salida: mandarina, bergamota y limon.\nCorazon: Pera jugosa y flor de azahar.\nFondo: cedro limpio, almizcle, ambar.",
+    "uso": "clima calido, citas casuales, diario (Masculino)",
+    "precio_5ml": 23.0,
+    "precio_10ml": 42.0
+  },
+  {
+    "nombre": "Rasasi Hawas Fire",
+    "imagen": "Rasasi Hawas Fire.png",
+    "img_url": "img/perfumes/Rasasi Hawas Fire.png",
+    "caracteristicas": "Salida: bergamota, canela y notas frescas especiadas.\nCorazon: flor de azahar.\nFondo: vainilla, ambar y maderas ahumadas.",
+    "uso": "dia, oficina, salidas, citas nocturnas (Masculino)",
+    "precio_5ml": 22.0,
+    "precio_10ml": 40.0
+  },
+  {
+    "nombre": "Bharara King",
+    "imagen": "Bharara King.png",
+    "img_url": "img/perfumes/Bharara King.png",
+    "caracteristicas": "Salida: naranja, bergamota, limon.\nCorazon: notas afrutadas.\nFondo: vainilla, almizcle, ambar.",
+    "uso": "noche, citas romanticas (Masculino)",
+    "precio_5ml": 24.0,
+    "precio_10ml": 45.0
+  },
+  {
+    "nombre": "F. Avenue Liquid Brun",
+    "imagen": "F. Avenue Liquid Brun.png",
+    "img_url": "img/perfumes/F. Avenue Liquid Brun.png",
+    "caracteristicas": "Salida: canela, bergamota, flor de azahar.\nCorazon: vainilla bourbon, elemi.\nFondo: praline, ambroxan, almizcle, madera de guayaco.",
+    "uso": "noches, clima fresco o frio, citas y ocasiones especiales (Masculino)",
+    "precio_5ml": 22.0,
+    "precio_10ml": 40.0
+  },
+  {
+    "nombre": "Lattafa Niche Emarati Khalid",
+    "imagen": "Lattafa Niche Emarati Khalid.png",
+    "img_url": "img/perfumes/Lattafa Niche Emarati Khalid.png",
+    "caracteristicas": "Salida: azafran, pimienta rosa, bergamota.\nCorazon: rosa, pachuli, cedro.\nFondo: ambar, oud, almizcle, vainilla.",
+    "uso": "noches, clima frio, citas y eventos formales u ocasiones MUY especiales (Masculino)",
+    "precio_5ml": 35.0,
+    "precio_10ml": 65.0
+  },
+  {
+    "nombre": "Rasasi Hawas Malibu",
+    "imagen": "Rasasi Hawas Malibu.png",
+    "img_url": "img/perfumes/Rasasi Hawas Malibu.png",
+    "caracteristicas": "Salida: pina y toques citricos.\nCorazon: acordes acuaticos y ligeros toques aromaticos.\nFondo: almizcle, ambar y maderas suaves.",
+    "uso": "playa, verano, salidas de dia y clima calido (Masculino)",
+    "precio_5ml": 20.0,
+    "precio_10ml": 36.0
+  },
+  {
+    "nombre": "Lattafa Qaed Al Fursan Untamed",
+    "imagen": "Lattafa Qaed Al Fursan Untamed.png",
+    "img_url": "img/perfumes/Lattafa Qaed Al Fursan Untamed.png",
+    "caracteristicas": "Salida: pina, bergamota y pimienta negra.\nCorazon: jazmin, lavanda y notas amaderadas.\nFondo: vainilla, ambar, oud y almizcle.",
+    "uso": "noches, salidas, clima fresco y citas (Masculino)",
+    "precio_5ml": 13.0,
+    "precio_10ml": 25.0
+  },
+  {
+    "nombre": "Lattafa Eclaire",
+    "imagen": "Lattafa Eclaire.png",
+    "img_url": "img/perfumes/Lattafa Eclaire.png",
+    "caracteristicas": "Salida: caramelo, leche, azucar.\nCorazon: flores blancas, miel.\nFondo: vainilla, praline, almizcle.",
+    "uso": "clima fresco y salidas casuales o citas (Femenino)",
+    "precio_5ml": 20.0,
+    "precio_10ml": 38.0
+  },
+  {
+    "nombre": "Maison A. Sceptre Malachite",
+    "imagen": "Maison A. Sceptre Malachite.png",
+    "img_url": "img/perfumes/Maison A. Sceptre Malachite.png",
+    "caracteristicas": "Salida: bergamota, pimienta rosa, incienso.\nCorazon: jazmin, cedro, pachuli.\nFondo: ambar, vainilla, oud, almizcle.",
+    "uso": "noches y clima fresco/frio (Masculino)",
+    "precio_5ml": 14.0,
+    "precio_10ml": 25.0
+  },
+  {
+    "nombre": "Lattafa Yara Rose",
+    "imagen": "Lattafa Yara Rose.png",
+    "img_url": "img/perfumes/Lattafa Yara Rose.png",
+    "caracteristicas": "Salida: frutas dulces y citricos suaves.\nCorazon: rosas cremosas con toque floral femenino.\nFondo: vainilla, almizcle y notas suaves dulces.",
+    "uso": "ideal para salidas, uso diario y clima fresco (Femenino)",
+    "precio_5ml": 16.0,
+    "precio_10ml": 30.0
+  },
+  {
+    "nombre": "Lattafa Yara Candy",
+    "imagen": "Lattafa Yara Candy.png",
+    "img_url": "img/perfumes/Lattafa Yara Candy.png",
+    "caracteristicas": "Salida: frutas dulces y caramelizadas.\nCorazon: notas tropicales y golosas con toque cremoso.\nFondo: vainilla, almizcle y dulzor suave.",
+    "uso": "ideal para salidas, noches y clima fresco; aroma juvenil, dulce y llamativo (Femenino)",
+    "precio_5ml": 15.0,
+    "precio_10ml": 28.0
+  },
+  {
+    "nombre": "Afnan Turathi Blue",
+    "imagen": "Afnan Turathi Blue.png",
+    "img_url": "img/perfumes/Afnan Turathi Blue.png",
+    "caracteristicas": "Salida: citricos frescos y toronja brillante.\nCorazon: notas amaderadas y especiadas suaves.\nFondo: almizcle, ambar y ligero toque ahumado.",
+    "uso": "ideal para uso diario, oficina y salidas (Masculino)",
+    "precio_5ml": 18.0,
+    "precio_10ml": 33.0
+  },
+  {
+    "nombre": "Dumont Nitro Red Intensely",
+    "imagen": "Dumont Nitro Red Intensely.png",
+    "img_url": "img/perfumes/Dumont Nitro Red Intensely.png",
+    "caracteristicas": "Salida: sandia, durazno, manzana y bergamota.\nCorazon: fresco y acuatico.\nFondo: dulce amaderado y calido.",
+    "uso": "ideal para verano, salidas, gym, fiestas y noches (Masculino)",
+    "precio_5ml": 21.0,
+    "precio_10ml": 40.0
+  },
+  {
+    "nombre": "Afnan 9 PM Night Out",
+    "imagen": "Afnan 9 PM Night Out.png",
+    "img_url": "img/perfumes/Afnan 9 PM Night Out.png",
+    "caracteristicas": "Salida: pina, manzana y citricos.\nCorazon: lavanda y notas ambaradas.\nFondo: vainilla, ambar y maderas.",
+    "uso": "ideal para noches, fiestas, citas, clima fresco (Masculino)",
+    "precio_5ml": 22.0,
+    "precio_10ml": 40.0
+  },
+  {
+    "nombre": "Lattafa Asad Bourbon",
+    "imagen": "Lattafa Asad Bourbon.png",
+    "img_url": "img/perfumes/Lattafa Asad Bourbon.png",
+    "caracteristicas": "Salida: lavanda, ciruela y pimienta rosa.\nCorazon: cacao y especias calidas.\nFondo: vainilla bourbon, ambar y vetiver.",
+    "uso": "ideal para noches, citas y clima fresco (Masculino)",
+    "precio_5ml": 17.0,
+    "precio_10ml": 31.0
+  },
+  {
+    "nombre": "Al Haramain Amber Oud Gold Edition",
+    "imagen": "Al Haramain Amber Oud Gold Edition.png",
+    "img_url": "img/perfumes/Al Haramain Amber Oud Gold Edition.png",
+    "caracteristicas": "Salida: Bergamota y notas verdes.\nCorazon: Melon, pina, ambar.\nFondo: vainilla, almizcle y notas amaderadas.",
+    "uso": "ideal para dia y noche, salidas casuales, citas, vacaciones, fiestas, eventos al aire (Masculino)",
+    "precio_5ml": 24.0,
+    "precio_10ml": 45.0
+  },
+  {
+    "nombre": "Giorgio Armani Stronger With You Intensely",
+    "imagen": "Giorgio Armani Stronger With You Intensely.png",
+    "img_url": "img/perfumes/Giorgio Armani Stronger With You Intensely.png",
+    "caracteristicas": "Salida: Pimienta rosa, enebro, violeta.\nCorazon: Toffee, canela, lavanda, salvia.\nFondo: vainilla, ambar y haba tonka.",
+    "uso": "ideal para noches, fiestas, citas romanticas, eventos elegantes (Masculino)",
+    "precio_5ml": 33.0,
+    "precio_10ml": 60.0
+  }
+]
