@@ -7,12 +7,12 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="/static/styles/style.css">
+    <link rel="stylesheet" href="/styles/style.css">
 </head>
 <body>
 
 <header class="logo-header">
-    <img src="/static/img/logo/aspire.png" alt="Aspire Logo" class="logo-main">
+    <img src="/img/logo/aspire.png" alt="Aspire Logo" class="logo-main">
 </header>
 
 <section class="hero" id="inicio">
@@ -71,7 +71,7 @@
         <p>Los decants son pequenas porciones de perfumes originales, cuidadosamente extraidas de sus frascos principales y trasladadas a envases mas practicos.</p>
         <p style="margin-top:18px;">Esto te permite probar diferentes fragancias sin necesidad de invertir en un frasco completo, ideal si estas buscando tu aroma ideal o quieres variar segun la ocasion.</p>
         <p style="margin-top:18px;">Cada decant conserva la misma esencia, calidad y aroma del perfume original, solo cambia la presentacion y el tamano. Son perfectos para llevar contigo, viajar o experimentar nuevos estilos sin compromiso.</p>
-        <img src="/static/img/fondos/DECANTS.jpeg" alt="Decants">
+        <img src="/img/fondos/DECANTS.jpeg" alt="Decants">
     </div>
 </section>
 
@@ -95,7 +95,7 @@
 </section>
 
 <div class="logo-footer">
-    <img src="/static/img/logo/aspire.png" alt="Aspire">
+    <img src="/img/logo/aspire.png" alt="Aspire">
     <p>Aspire &mdash; Decants de Perfumes Exclusivos</p>
 </div>
 
@@ -131,14 +131,14 @@
 var perfumesData = [];
 
 // --- CARGAR FONDOS ---
-fetch('/static/api/fondos.json')
+fetch('/api/fondos.json')
     .then(function(r) { return r.json(); })
     .then(function(fondos) {
         var container = document.getElementById('hero-bgs');
         fondos.forEach(function(f, i) {
             var div = document.createElement('div');
             div.className = 'hero-bg' + (i === 0 ? ' active' : '');
-            div.style.backgroundImage = "url('/static/" + f + "')";
+            div.style.backgroundImage = "url('/" + f + "')";
             container.appendChild(div);
         });
         iniciarRotacion();
@@ -156,7 +156,7 @@ function iniciarRotacion() {
 }
 
 // --- CARGAR PERFUMES ---
-fetch('/static/api/perfumes.json')
+fetch('/api/perfumes.json')
     .then(function(r) { return r.json(); })
     .then(function(data) {
         perfumesData = data;
@@ -169,7 +169,7 @@ fetch('/static/api/perfumes.json')
             })(i);
             card.innerHTML =
                 '<div class="perfume-card-img-wrap">' +
-                '<img src="/static/' + p.img_url + '" alt="' + p.nombre + '" loading="lazy">' +
+                '<img src="/' + p.img_url + '" alt="' + p.nombre + '" loading="lazy">' +
                 '</div>' +
                 '<div class="name">' + p.nombre + '</div>';
             grid.appendChild(card);
@@ -187,7 +187,7 @@ var modalP10 = document.getElementById('modalP10');
 
 function abrirModal(i) {
     var p = perfumesData[i];
-    modalImg.src = '/static/' + p.img_url;
+    modalImg.src = '/' + p.img_url;
     modalTitle.textContent = p.nombre;
     modalChar.textContent = p.caracteristicas;
     modalUso.textContent = p.uso;
